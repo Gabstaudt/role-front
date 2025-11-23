@@ -1,9 +1,5 @@
 "use client";
-
-import {
-  MapContainer as LeafletMapContainer,
-  TileLayer as LeafletTileLayer,
-} from "react-leaflet";
+import {MapContainer as LeafletMapContainer,TileLayer as LeafletTileLayer,} from "react-leaflet";
 import type { LatLngExpression } from "leaflet";
 
 const BELEM_CENTER: LatLngExpression = [-1.455833, -48.503889];
